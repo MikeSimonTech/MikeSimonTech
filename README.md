@@ -17,7 +17,6 @@ This is not lab-only work. It is written as if supporting a production environme
 
   - [Active Directory Home Lab](https://github.com/MikeSimonTech/Active-Directory-Lab)
   - [Okta Implementations](https://github.com/MikeSimonTech/Okta-Implementations)
-  - [CyberArk Implementations](https://github.com/MikeSimonTech/Active-Directory-Lab)
 
 <h2>My Certifications</h2>
 - CompTIA Security+
