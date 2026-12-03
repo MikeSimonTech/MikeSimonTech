@@ -16,7 +16,7 @@ This is not lab-only work. It is written as if supporting a production environme
 <h2>👨‍💻 My Cybersecurity Projects:</h2>
 
   <!-- this is commented out [Active Directory Home Lab](https://github.com/MikeSimonTech/Active-Directory-Lab) -->
-  - [Okta Implementations](https://github.com/MikeSimonTech/Okta-Implementations)
+  - [Okta - Active Directory (AD) Implementations](https://github.com/MikeSimonTech/Okta-Implementations)
 
 <h2>My Certifications</h2>
 - CompTIA Security+
