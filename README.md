@@ -25,12 +25,14 @@ This is not lab-only work. It is written as if supporting a production environme
 - CyberArk Sentry
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 
-<!-- this is commented out - [ Okta Certified Professional ](https://www.youtube.com/watch?v=a83ASGn_V_s) -->
+<!-- this is commented out - [ Okta Certified Professional ](https://www.youtube.com/watch?v=a83ASGn_V_s) 
 
 
 <h2>📺 Popular YouTube Videos</h2>
 
 - [ Tutorial Active Directory Home Lab](https://www.youtube.com/watch?v=a83ASGn_V_s)
+
+-->
   
 ## Core IAM Focus Areas
 
